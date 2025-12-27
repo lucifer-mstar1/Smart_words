@@ -1,0 +1,141 @@
+{
+  "@@locale": "uz",
+  "appTitle": "Smart Words",
+  "chooseLanguage": "Tilni tanlang",
+  "homeMotivation": "**Kichik qadamlar** katta rejalardan kuchli. Tilni tanlang, o‘yin yarating va bugunoq birinchi **10 ball**ni yuting 😄",
+  "continueBtn": "Davom etish",
+  "yourWords": "So‘zlar ro‘yxati",
+  "addWordHint": "So‘z kiriting (+ ni bosing)",
+  "addDefinitionHint": "Ta’rif kiriting (3-75 ta so‘z)",
+  "definitionRules": "Ta’rif {min}-{max} ta so‘zdan iborat bo‘lsin.",
+  "@definitionRules": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "invalidDefinition": "Ta’rif {min}-{max} ta so‘zdan iborat bo‘lishi kerak.",
+  "@invalidDefinition": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "definition": "Ta’rif",
+  "definitionMissing": "(Ta’rif yo‘q)",
+  "needDefinitions": "Iltimos, barcha so‘zlar uchun ta’rif kiriting.",
+  "add": "Qo‘shish",
+  "startGame": "O‘yinni boshlash",
+  "enterLetter": "Harf kiriting",
+  "check": "Tekshirish",
+  "skip": "O‘tkazib yuborish",
+  "see": "Ko‘rsatish",
+  "trade": "Almashish",
+  "walletTitle": "Hamyon",
+  "scores": "Ball",
+  "sees": "Ko‘rsatishlar",
+  "buySeeFor50": "{price} ball evaziga 1 ta Ko‘rsatish",
+  "@buySeeFor50": {
+    "placeholders": {
+      "price": {}
+    }
+  },
+  "notEnoughScore": "Ball yetarli emas.",
+  "boughtOneSee": "1 ta Ko‘rsatish oldingiz!",
+  "noSeesLeft": "Ko‘rsatish krediti qolmadi.",
+  "motivateTitle": "Hey, taslim bo‘lmang",
+  "motivateBody": "Xato qilish normal. Ballingizni 100 ga qaytardim. Chuqur nafas oling va yana urinib ko‘ring — siz uddalaysiz.",
+  "ok": "OK",
+  "correct": "To‘g‘ri!",
+  "wrong": "Xato",
+  "round": "{n}-round",
+  "roundOf": "Raund {current} / {total}",
+  "@roundOf": {
+    "placeholders": {
+      "current": {},
+      "total": {}
+    }
+  },
+  "@round": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "xp": "XP",
+  "streak": "Seriya",
+  "hearts": "Urinish",
+  "rank": "Liga",
+  "youWin": "Topdingiz!",
+  "youLose": "Urinish tugadi!",
+  "wordWas": "So‘z: {w}",
+  "@wordWas": {
+    "placeholders": {
+      "w": {}
+    }
+  },
+  "nextRound": "Keyingi round",
+  "playAgain": "Qayta o‘ynash",
+  "needWords": "Boshlash uchun kamida 1 ta so‘z qo‘shing.",
+  "yourGames": "O‘yinlaringiz",
+  "addGame": "O‘yin qo‘shish",
+  "noGamesYet": "Hozircha o‘yin yo‘q. Birinchi o‘yinni yaratish uchun \"O‘yin qo‘shish\"ni bosing.",
+  "gameNameHint": "O‘yin nomi",
+  "untitledGame": "Nomsiz o‘yin",
+  "newGame": "Yangi o‘yin",
+  "editGame": "O‘yinni tahrirlash",
+  "saveGame": "O‘yinni saqlash",
+  "wordsCount": "{n} ta so‘z",
+  "@wordsCount": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "play": "O‘ynash",
+  "playedOnce": "1 marta o‘ynaldi",
+  "changeLanguage": "Tilni almashtirish",
+  "deleteGameTitle": "O‘yinni o‘chirish?",
+  "deleteGameBody": "\"{name}\" o‘yini o‘chirilsinmi?",
+  "@deleteGameBody": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "cancel": "Bekor qilish",
+  "delete": "O‘chirish",
+  "wordAlreadyExists": "Bu so‘z allaqachon bor.",
+  "wordTooLong": "So‘z juda uzun (maks. {max} ta belgi).",
+  "@wordTooLong": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "practiceMode": "Mashq rejimi",
+  "gameOverTitle": "O‘yin tugadi",
+  "skippedAllSpeech": "Bugun hammasini o‘tkazib yubordingiz — mayli. **Qayta boshlang**: 1 ta oson so‘zni tanlang, nafas oling, va uni toping. Ertaga sizniki.",
+  "perfectRunTitle": "Zo‘r natija!",
+  "perfectRunSpeech": "🔥 **Mukammal raund!** Skip yo‘q, hint yo‘q. Diqqatingiz o‘tkir, fikringiz sokin, yakun kuchli. Shu ritmda davom eting: yana bitta o‘yin, yana bitta g‘alaba, bugun yana qayta qiling, ertaga ham shunday bo‘ladi.",
+  "addGameTitle": "Yangi o'yin qo'shish",
+  "finish": "Tugatish",
+  "leave": "Chiqish",
+  "leaveGameBody": "O'yindan chiqmoqchimisiz? Jarayon saqlanmaydi.",
+  "leaveGameTitle": "O'yindan chiqish",
+  "madeWithCredit": "Yashnarbek G'ofirjonov bilan yaratildi",
+  "@addGameTitle": {
+    "description": ""
+  },
+  "@finish": {
+    "description": ""
+  },
+  "@leave": {
+    "description": ""
+  },
+  "@leaveGameBody": {
+    "description": ""
+  },
+  "@leaveGameTitle": {
+    "description": ""
+  },
+  "@madeWithCredit": {
+    "description": ""
+  }
+}

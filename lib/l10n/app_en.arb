@@ -1,0 +1,126 @@
+{
+  "@@locale": "en",
+  "appTitle": "Smart Words",
+  "chooseLanguage": "Choose language",
+  "homeMotivation": "**Tiny steps** beat big plans. Pick a language, build a game, and win your first **10 score** today 😄",
+  "continueBtn": "Continue",
+  "yourWords": "Your words",
+  "addWordHint": "Add a word (press +)",
+  "addDefinitionHint": "Add a definition (3-75 words)",
+  "definitionRules": "Definition must be {min}-{max} words.",
+  "@definitionRules": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "invalidDefinition": "Definition must be {min}-{max} words.",
+  "@invalidDefinition": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "definition": "Definition",
+  "definitionMissing": "(Definition missing)",
+  "needDefinitions": "Please add definitions for all words.",
+  "add": "Add",
+  "startGame": "Start game",
+  "enterLetter": "Enter a letter",
+  "check": "Check",
+  "skip": "Skip",
+  "see": "See",
+  "trade": "Trade",
+  "walletTitle": "Wallet",
+  "scores": "Scores",
+  "sees": "Sees",
+  "buySeeFor50": "Trade {price} scores for 1 See",
+  "@buySeeFor50": {
+    "placeholders": {
+      "price": {}
+    }
+  },
+  "notEnoughScore": "Not enough scores.",
+  "boughtOneSee": "You bought 1 See!",
+  "noSeesLeft": "No See credits left.",
+  "motivateTitle": "Hey, don't give up",
+  "motivateBody": "Mistakes are normal. I reset your score to 100. Take a breath and try again — you can do it.",
+  "ok": "OK",
+  "correct": "Correct!",
+  "wrong": "Wrong",
+  "round": "Round {n}",
+  "roundOf": "Round {current} of {total}",
+  "@roundOf": {
+    "placeholders": {
+      "current": {},
+      "total": {}
+    }
+  },
+  "@round": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "xp": "XP",
+  "streak": "Streak",
+  "hearts": "Hearts",
+  "rank": "Rank",
+  "youWin": "You solved it!",
+  "youLose": "No hearts left!",
+  "wordWas": "Word was: {w}",
+  "@wordWas": {
+    "placeholders": {
+      "w": {}
+    }
+  },
+  "nextRound": "Next round",
+  "finish": "Finish",
+  "playAgain": "Play again",
+  "needWords": "Add at least 1 word to start.",
+  "yourGames": "Your games",
+  "addGame": "Add game",
+  "addGameTitle": "Create a new game",
+  "noGamesYet": "No games yet. Tap \"Add game\" to create your first one.",
+  "gameNameHint": "Game name",
+  "untitledGame": "Untitled game",
+  "newGame": "New game",
+  "editGame": "Edit game",
+  "saveGame": "Save game",
+  "play": "Play",
+  "playedOnce": "Played",
+  "wordsCount": "{n} words",
+  "@wordsCount": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "changeLanguage": "Change language",
+  "deleteGameTitle": "Delete this game?",
+  "deleteGameBody": "\"{name}\" will be removed from your list.",
+  "@deleteGameBody": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "cancel": "Cancel",
+  "leave": "Leave",
+  "leaveGameTitle": "Leave the game?",
+  "leaveGameBody": "If you leave now, this run won’t be saved as played. Your score won’t change either.",
+  "delete": "Delete",
+  "wordAlreadyExists": "This word already exists in the game.",
+  "wordTooLong": "Word is too long (max {max} characters).",
+  "@wordTooLong": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "practiceMode": "Practice (no score)",
+  "gameOverTitle": "Game over",
+  "skippedAllSpeech": "You skipped everything today — that’s okay. **Restart small**: pick 1 easy word, breathe, and win it. Tomorrow is yours.",
+  "perfectRunTitle": "Perfect run!",
+  "perfectRunSpeech": "🔥 **Perfect run!** No skips, no hints. Your focus was sharp, your mind was calm, and you finished strong. Keep this rhythm: one more game, one more victory, repeat today again.",
+  "madeWithCredit": "Made with Yashnarbek G'ofirjonov",
+  "@madeWithCredit": {
+    "description": ""
+  }
+}

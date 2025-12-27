@@ -1,0 +1,129 @@
+{
+  "@@locale": "ru",
+  "appTitle": "Smart Words",
+  "chooseLanguage": "Выберите язык",
+  "homeMotivation": "**Маленькие шаги** сильнее больших планов. Выберите язык, создайте игру и заработайте первые **10 очков** уже сегодня 😄",
+  "continueBtn": "Продолжить",
+  "yourWords": "Ваши слова",
+  "addWordHint": "Добавьте слово (нажмите +)",
+  "addDefinitionHint": "Добавьте определение (3-75 слов)",
+  "definitionRules": "Определение должно быть {min}-{max} слов.",
+  "@definitionRules": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "invalidDefinition": "Определение должно быть {min}-{max} слов.",
+  "@invalidDefinition": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "definition": "Определение",
+  "definitionMissing": "(Нет определения)",
+  "needDefinitions": "Пожалуйста, добавьте определения для всех слов.",
+  "add": "Добавить",
+  "startGame": "Начать игру",
+  "enterLetter": "Введите букву",
+  "check": "Проверить",
+  "skip": "Пропустить",
+  "see": "Показать",
+  "trade": "Обмен",
+  "walletTitle": "Кошелёк",
+  "scores": "Очки",
+  "sees": "Подсказки",
+  "buySeeFor50": "Обменять {price} очков на 1 подсказку",
+  "@buySeeFor50": {
+    "placeholders": {
+      "price": {}
+    }
+  },
+  "notEnoughScore": "Не хватает очков.",
+  "boughtOneSee": "Вы купили 1 подсказку!",
+  "noSeesLeft": "Подсказок больше нет.",
+  "motivateTitle": "Эй, не сдавайся",
+  "motivateBody": "Ошибки — это нормально. Я сбросил ваш счёт до 100. Сделайте вдох и попробуйте снова — у вас получится.",
+  "ok": "OK",
+  "correct": "Верно!",
+  "wrong": "Неверно",
+  "round": "Раунд {n}",
+  "roundOf": "Раунд {current} из {total}",
+  "@roundOf": {
+    "placeholders": {
+      "current": {},
+      "total": {}
+    }
+  },
+  "@round": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "xp": "XP",
+  "streak": "Серия",
+  "hearts": "Жизни",
+  "rank": "Лига",
+  "youWin": "Вы угадали!",
+  "youLose": "Жизни закончились!",
+  "wordWas": "Слово: {w}",
+  "@wordWas": {
+    "placeholders": {
+      "w": {}
+    }
+  },
+  "nextRound": "Следующий раунд",
+  "finish": "Завершить",
+  "playAgain": "Сыграть снова",
+  "needWords": "Добавьте хотя бы 1 слово.",
+  "yourGames": "Ваши игры",
+  "addGame": "Добавить игру",
+  "noGamesYet": "Игр пока нет. Нажмите \"Добавить игру\", чтобы создать первую.",
+  "gameNameHint": "Название игры",
+  "untitledGame": "Без названия",
+  "newGame": "Новая игра",
+  "editGame": "Редактировать",
+  "saveGame": "Сохранить игру",
+  "play": "Играть",
+  "playedOnce": "сыграно 1 раз",
+  "wordsCount": "Слов: {n}",
+  "@wordsCount": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "deleteGameTitle": "Удалить игру?",
+  "deleteGameBody": "Удалить \"{name}\"? Это действие нельзя отменить.",
+  "@deleteGameBody": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "cancel": "Отмена",
+  "leave": "Выйти",
+  "leaveGameTitle": "Выйти из игры?",
+  "leaveGameBody": "Если выйдете сейчас, этот заход не отметится как сыгранный. Очки тоже не изменятся.",
+  "delete": "Удалить",
+  "wordAlreadyExists": "Это слово уже добавлено.",
+  "wordTooLong": "Слово слишком длинное (макс. {max} символов).",
+  "@wordTooLong": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "practiceMode": "Режим практики (без очков)",
+  "gameOverTitle": "Игра окончена",
+  "skippedAllSpeech": "Сегодня вы всё пропустили — нормально. **Начните заново**: выберите 1 лёгкое слово, вдохните, и выиграйте его. Завтра будет лучше точно.",
+  "perfectRunTitle": "Идеально!",
+  "perfectRunSpeech": "🔥 **Идеальный заход!** Без пропусков, без подсказок. Фокус острый, мысли спокойные, финиш сильный. Держите ритм: ещё одна игра, ещё одна победа — повторите сегодня снова, и завтра тоже будет легче для вас.",
+  "changeLanguage": "Сменить язык",
+  "addGameTitle": "Добавить игру",
+  "madeWithCredit": "Сделано вместе с Yashnarbek G'ofirjonov",
+  "@addGameTitle": {
+    "description": ""
+  },
+  "@madeWithCredit": {
+    "description": ""
+  }
+}
